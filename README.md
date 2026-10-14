@@ -5,6 +5,8 @@ This project is a custom designed, two layer flight controller built to serve as
 
 ## PCB design 
 
+<img width="559" height="590" alt="Screenshot 2026-10-14 015048" src="https://github.com/user-attachments/assets/c066f9be-2f3c-4843-922e-c841ac16a7e2" />
+
 <img width="1132" height="1247" alt="image" src="https://github.com/user-attachments/assets/60570cfd-b0f7-41e0-9194-e53c367f48d5" />
 
 <img width="1726" height="1731" alt="image" src="https://github.com/user-attachments/assets/162fdb4e-1847-43e5-aac3-48253444f395" />
